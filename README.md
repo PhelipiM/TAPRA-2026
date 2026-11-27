@@ -147,3 +147,9 @@ Erros diferentes indicam etapas diferentes: `40615` é firewall; `18456`/“logi
 ### 7. Carga diária
 
 Após a implantação, `sync_bronze_to_target_db_daily` executa automaticamente todos os dias às 02:00 UTC (23:00 em Brasília). Ela usa os snapshots mais recentes e faz upsert das tabelas. O gatilho HTTP permanece disponível para cargas iniciais e testes manuais. Alterar apenas as variáveis no Portal não implanta código novo; para ativar mudanças no timer, implante a versão atualizada da Function App.
+
+<img width="1189" height="765" alt="image" src="https://github.com/user-attachments/assets/5581e9f2-71fa-4f53-be93-0aff04f96cb8" />
+<img width="1194" height="757" alt="image" src="https://github.com/user-attachments/assets/5b3ca60d-691d-4c9d-af22-b0deab880037" />
+<img width="1189" height="759" alt="image" src="https://github.com/user-attachments/assets/cd595bdb-0a70-4dba-acac-1abf765c2904" />
+
+
